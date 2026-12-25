@@ -9,7 +9,9 @@ LispM is split into focused repositories under the top-level umbrella **[lispm](
 - **[lispm](https://github.com/LispMachineLab/lispm)**: top-level umbrella, release manifest (`components.eld`), and entry point.
 - **[lispm-agent](https://github.com/LispMachineLab/lispm-agent)**: AI agents that run inside Emacs, with org conversations, Elisp/MCP tools, skills, and multi-agent messaging.
 - **[lispm-desktop](https://github.com/LispMachineLab/lispm-desktop)**: Emacs laid out as a classic-style desktop (Symbolics Open Genera, Mac OS 9 Platinum/Dracula, Windows 3.2), ready from the first start.
-- **[lispm-kernel](https://github.com/LispMachineLab/lispm-kernel)**: Common Lisp (SBCL) background runtime kernel and core primitives (`lispm-exec`, `lispm-local-http`, `lispm-websocket`, `auth`, and `security`).
+- **[lispm-kernel](https://github.com/LispMachineLab/lispm-kernel)**: Common Lisp (SBCL) background runtime kernel and core primitives (`lispm-exec`, `lispm-local-http`, and `lispm-websocket`).
+- **[lispm-auth](https://github.com/LispMachineLab/lispm-auth)**: encrypted credential store for LispM.
+- **[lispm-security](https://github.com/LispMachineLab/lispm-security)**: static analysis, tool pinning, and OSV security checks for LispM.
 - **[lispm-ui](https://github.com/LispMachineLab/lispm-ui)**: pure UI and SDK layer (controls, forms, OS look skins, `lispm-kit`, `lispm-prebuilt`, and `lispm-llm-provider`).
 - **[lispm-store](https://github.com/LispMachineLab/lispm-store)**: the App Store catalog of standalone Emacs applications, roles, and skills (including **[lispm-browser](https://github.com/LispMachineLab/lispm-browser)**, **[lispm-remote](https://github.com/LispMachineLab/lispm-remote)**, **[lispm-writingwell](https://github.com/LispMachineLab/lispm-writingwell)**, and **[lispm-mail](https://github.com/LispMachineLab/lispm-mail)**).
 
